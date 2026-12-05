@@ -20,10 +20,6 @@ Oct 2026 – Present
 
 ## Technical Stack
 
-### Languages
-
-[![Languages](https://skillicons.dev/icons?i=ts,js,py,cpp)](https://skillicons.dev)
-
 ### Frontend
 
 [![Frontend](https://skillicons.dev/icons?i=vue,nuxt,react,nextjs)](https://skillicons.dev)
