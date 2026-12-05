@@ -1,7 +1,7 @@
 
 # Isaac Kang
 
-**Research & Development, Full-Stack**
+**R&D Researcher · Full-Stack Development**
 
 [![Tech Blog](https://img.shields.io/badge/Tech%20Blog-EA5314?style=flat-square&logo=tistory&logoColor=white)](https://kangdy25.tistory.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/issac-kang-26a055321/)
