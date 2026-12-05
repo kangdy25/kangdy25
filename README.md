@@ -13,9 +13,7 @@ Currently working at Leaders Systems, with a focus on web applications and a gro
 
 ## Experience
 
-### Leaders Systems
-
-**R&D, Full-Stack Researcher**  
+### Leaders Systems (R&D, Full-Stack Researcher)
 Oct 2026 – Present
 
 ## Technical Stack
