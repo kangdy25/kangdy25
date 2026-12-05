@@ -1,82 +1,57 @@
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Isaac&fontSize=80&fontColor=ffffff&fontAlignY=40"
-  width="100%"
-  alt="Isaac GitHub Profile Header"
-/>
 
-<p>
-  <a href="https://tropical-pasta-efb.notion.site/Isaac-Kang-s-PORTFOLIO-33100d342f96837bbe2181f8b6358744?source=copy_link">
-    <img
-      src="https://img.shields.io/badge/PORTFOLIO(Korean)-000000?style=flat-square&logo=notion&logoColor=white"
-      alt="Portfolio"
-    />
-  </a>
-  <a href="https://kangdy25.tistory.com/">
-    <img src="https://img.shields.io/badge/Tech%20Blog-EA5314?style=flat-square&logo=tistory&logoColor=white" alt="Tech Blog" />
-  </a>
-  <a href="https://www.linkedin.com/in/issac-kang-26a055321/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
-</p>
+# Isaac Kang
 
-## 🗣️ About Me
+**Research & Development, Full-Stack**
 
-### 저는 보이는 것 너머의 본질까지 고민하는 개발자 강이삭입니다.
+[![Tech Blog](https://img.shields.io/badge/Tech%20Blog-EA5314?style=flat-square&logo=tistory&logoColor=white)](https://kangdy25.tistory.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/issac-kang-26a055321/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=notion&logoColor=white)](https://tropical-pasta-efb.notion.site/Isaac-Kang-s-PORTFOLIO-33100d342f96837bbe2181f8b6358744?source=copy_link)
 
-- 🤝 팀원들과 원활한 커뮤니케이션과 상호 존중을 바탕으로 협업하는 것을 중요하게 생각합니다.
-- 🎨 사용자가 마주하는 화면에서는 자연스럽고 일관된 사용자 경험을 만드는 것을 추구합니다.
-- ⚡ 성능 최적화와 유지보수성, 확장성을 고려한 구조를 설계하는 것을 좋아합니다.
-- 📚 새로운 서비스를 만들기 위해 도메인을 이해하고 배우는 과정을 즐깁니다.
+Software engineer interested in building reliable, maintainable, and scalable systems.
 
-## 🛠 Tech
+Currently working at Leaders Systems, with a focus on web applications and a growing interest in AI infrastructure and GPU computing.
+
+## Experience
+
+### Leaders Systems
+
+**R&D, Full-Stack Researcher**  
+Oct 2026 – Present
+
+## Technical Stack
+
+### Languages
+
+[![Languages](https://skillicons.dev/icons?i=ts,js,py,cpp)](https://skillicons.dev)
 
 ### Frontend
 
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,vue,nuxt,react,nextjs" />
-</p>
+[![Frontend](https://skillicons.dev/icons?i=vue,nuxt,react,nextjs)](https://skillicons.dev)
 
 ### Backend
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,django,nodejs" />
-</p>
+[![Backend](https://skillicons.dev/icons?i=fastapi,django,nodejs)](https://skillicons.dev)
 
-### DevOps & Tools
+### Infrastructure & DevOps
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,aws,vercel,docker,githubactions," />
-</p>
+[![Infrastructure](https://skillicons.dev/icons?i=linux,docker,kubernetes,git,gitlab,githubactions)](https://skillicons.dev)
 
-## 🎓 Education
+## Technical Interests
 
-### Korea National Open University
+- Software Architecture & System Design
+- AI Infrastructure & GPU Computing
+- Container Orchestration
+- System Performance & Observability
+- Identity & Access Management
 
-- **B.S.** Computer Science (2023.08 – 2026.08)
+## Open Source Contributions
 
-### Gachon University
+- [gfxfundamentals/webgl2-fundamentals](https://github.com/gfxfundamentals/webgl2-fundamentals)
+  - Korean localization and documentation improvements
+- [toss/frontend-fundamental](https://github.com/toss/frontend-fundamental)
+  - Fixed a web manifest 404 issue
 
-- Psychology (2021.03 – 2023.07)
-- Liberal Arts (2020.03 – 2021.02)
+## Contact
 
-## 💼 Experience
-
-### Open Source Contributor
-- **gfxfundamentals/webgl2-fundamentals**
-  - ko translation, fix typo
-  - fix: correct toc title, fix symbol issue in ko translation
-
-- **toss/frontend-fundamental**
-    - Fix `site.webmanifest` 404 issue
-
-### Activity
-- SWYP 12th | Frontend Developer | (2026.01 ~ 2026.02)
-
-## 📫 Contact
-
-- 📧 Email : <a href="mailto:canfrog@naver.com">canfrog@naver.com</a>
-- 🐙 GitHub : https://github.com/kangdy25
-- 📝 Blog : https://kangdy25.tistory.com
+- Email: [canfrog@naver.com](mailto:canfrog@naver.com)
+- Blog: https://kangdy25.tistory.com/
